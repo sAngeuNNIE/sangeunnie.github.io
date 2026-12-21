@@ -418,3 +418,6 @@ h2{font-size:clamp(28px,2.9vw,42px);line-height:1.06}
 .hero-copy{align-self:center}
 @media(min-width:901px){.hero{padding-bottom:56px}}
 .ticket,.receipt{filter:drop-shadow(0 1px 0 #cfcbe0) drop-shadow(0 10px 22px rgba(30,20,82,.10))}
+.portrait{background:none}.portrait img{filter:none;mix-blend-mode:normal}
+.racehead h2{font-size:clamp(28px,2.9vw,42px)}
+@media(min-width:901px){.stops li{min-height:56vh}}
