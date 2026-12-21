@@ -24,7 +24,12 @@
 
 <header class="top">
   <a class="name" href="#home">Sang Eun Lee</a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main">
+    <div class="work"><button type="button" id="workBtn" aria-expanded="false" aria-controls="workMenu">Work</button>
+      <div class="menu" id="workMenu" hidden><a href="paid-ads.html">Paid ads</a><a href="edm.html">Email (EDM)</a><a href="online-store.html">Online store</a><a href="ten-and-done.html">Ten &amp; Done app</a></div>
+    </div>
+    <a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main>
@@ -53,6 +58,7 @@
         <div><dt>Air circulator campaign, September 2026</dt><dd>8.99x return</dd></div>
       </dl>
       <p class="note">I now run the Google Ads account too: campaign setup, bids, keywords and budgets.</p>
+      <a class="btn" href="paid-ads.html">Read the paid ads case study</a>
     </div>
     <div class="till">
       <div class="tiles" id="tiles" aria-hidden="true"></div>
@@ -95,7 +101,8 @@
       <p>People spending hundreds on a rice cooker have questions. I rebuilt 11 product pages across 8 categories so the answers come first: a short buying summary, a comparison with the other models, then FAQs.</p>
       <p>Every claim is checked against the Australian manual or head office documents before it goes live.</p>
       <p>For shoppers who can’t choose, I designed a six-question rice cooker finder.</p>
-      <a class="btn" href="https://www.cuckooaustralia.com.au/pages/find-your-cuckoo-rice-cooker" target="_blank" rel="noopener">Try the rice cooker finder</a>
+      <div class="two"><a class="btn" href="online-store.html">Read the online store case study</a>
+      <a class="btn ghost" href="https://www.cuckooaustralia.com.au/pages/find-your-cuckoo-rice-cooker" target="_blank" rel="noopener">Try the rice cooker finder</a></div>
     </div>
   </div>
 </section>
@@ -103,13 +110,14 @@
 <section class="mail">
   <div class="wrap mail-grid">
     <div class="copy">
-      <h2>Out of 100 inboxes, 29 to 34 open it</h2>
-      <p>I plan, design and send CUCKOO’s email campaigns in Shopify: seasonal sales, new products, recipes and subscriber offers. That is more than 40 campaigns since May 2026.</p>
+      <h2>Out of 100 inboxes, 28 to 39 open it</h2>
+      <p>I plan, design and send CUCKOO’s email (EDM) campaigns in Shopify: seasonal sales, new products, recipes and subscriber offers. That is more than 40 campaigns since May 2026.</p>
       <p>Each one follows the same calendar as the ads and the store, so a customer sees one offer wherever they meet it.</p>
+      <a class="btn" href="edm.html">See the emails</a>
     </div>
     <div class="inbox-wrap">
-      <div class="inbox" id="inbox" role="img" aria-label="A grid of 100 envelopes. 29 are open and 5 more are half open, showing a typical open rate of 29 to 34 percent."></div>
-      <p class="fine">Typical open rate per campaign. Solid red envelopes are the 29, pale red ones the range up to 34.</p>
+      <div class="inbox" id="inbox" role="img" aria-label="A grid of 100 envelopes. 28 are open and 11 more are half open, showing open rates of 28 to 39 percent."></div>
+      <p class="fine">Open rates across 11 campaigns sent from 6 November to 15 December 2026. Solid red envelopes are the lowest, 28. Pale red ones show the range up to 39.</p>
     </div>
   </div>
 </section>
@@ -122,6 +130,7 @@
       <p>Ten &amp; Done turns that into a café stamp card. Ten questions a day, one stamp each. It times you against real section targets, asks why you missed a question, and brings it back after one, three and seven days.</p>
       <p class="note">I designed it and built it with AI as my co-developer. It runs in English, Korean, and Simplified and Traditional Chinese.</p>
       <p>I’m applying the same idea at work: AI-assisted workflows for ad reporting, promotion planning, review monitoring and email production, each with a person checking the result.</p>
+      <a class="btn light" href="ten-and-done.html">See how the app works</a>
     </div>
     <div class="card">
       <div class="card-head">
@@ -173,6 +182,7 @@
   </div>
   <p class="fine">CUCKOO and NELLO campaign images belong to their brands and are shown as examples of my work.</p>
 </footer>
+<script src="site.js" defer></script>
 <script src="main.js" defer></script>
 </body>
 </html>

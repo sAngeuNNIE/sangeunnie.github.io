@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten &amp; Done | Sang Eun Lee</title>
+<meta name="description" content="A daily GMAT practice app I designed and built with AI, starting from what test-takers complain about.">
+<meta name="theme-color" content="#ffd21f">
+<link rel="canonical" href="https://sangeunnie.github.io/ten-and-done.html">
+<meta property="og:url" content="https://sangeunnie.github.io/ten-and-done.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ten &amp; Done | Sang Eun Lee">
+<meta property="og:description" content="A daily GMAT practice app I designed and built with AI, starting from what test-takers complain about.">
+<meta property="og:image" content="https://sangeunnie.github.io/img/share.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd21f'/%3E%3Cpath d='M8 4h16v22l-4-3-4 3-4-3-4 3z' fill='%23fff'/%3E%3Cpath d='M12 10h8M12 14h8' stroke='%231e1452' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body class="case c-app">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="index.html#home">Sang Eun Lee</a>
+  <nav aria-label="Main">
+    <div class="work"><button type="button" id="workBtn" aria-expanded="false" aria-controls="workMenu">Work</button>
+      <div class="menu" id="workMenu" hidden><a href="paid-ads.html">Paid ads</a><a href="edm.html">Email (EDM)</a><a href="online-store.html">Online store</a><a href="ten-and-done.html" aria-current="page">Ten &amp; Done app</a></div>
+    </div>
+    <a href="index.html#experience">Experience</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+<section class="chero"><div class="wrap"><h1 class="flex-type" aria-label="Ten a day, then done"><span class="ln">Ten a day,</span><span class="ln">then done</span></h1><div class="chero-foot"><p class="lede">I hadn’t studied for an exam since graduating, and starting again was the hard part. So I made a GMAT app for myself: ten questions, ten stamps, finished.</p><dl class="brief"><div><dt>Role</dt><dd>Research, design, testing</dd></div><div><dt>Built with</dt><dd>AI as co-developer</dd></div><div><dt>Languages</dt><dd>English, Korean, Chinese (2)</dd></div></dl></div></div></section>
+<section class="gripes"><div class="wrap split"><h2>First I read the complaints</h2>
+  <div><p class="under">I went through App Store reviews and GMAT Club threads before drawing anything. The same problems kept coming up, and each one became a feature.</p>
+  <ul class="swap">
+   <li><em>Running out of time</em><span>A pace bar and a let-go button</span></li>
+   <li><em>Repeating the same mistakes</em><span>Misses tagged by reason, then repeated</span></li>
+   <li><em>Not keeping it up</em><span>Ten a day, with a stamp for each</span></li>
+   <li><em>Practice that isn’t like the real test</em><span>Exam mode with checkpoints and three edits</span></li>
+  </ul></div></div></section>
+<section class="tour"><div class="wrap tourgrid"><div class="tourphone"><div class="phone"><div class="screen fixed" id="shots"><img src="img/app_home.jpg" width="645" height="1320" alt="Today screen with a lesson and practice modes" class="on"><img src="img/app_q.jpg" width="645" height="1320" alt="Question screen with a pace bar"><img src="img/app_letgo.jpg" width="645" height="1320" alt="Question over time, with a Guess and move on button"><img src="img/app_tag2.jpg" width="645" height="1320" alt="Explanation screen asking why the answer was wrong"><img src="img/app_notes.jpg" width="645" height="1320" alt="Mistakes screen grouped by reason"></div></div></div><ol class="stops" id="stops"><li data-s="0"><h3>Learn it, then practise it</h3><p>Every day opens with a five-minute lesson on one concept. The ten questions that follow use it.</p><img class="inl" src="img/app_home.jpg" width="645" height="1320" loading="lazy" alt="Today screen with a lesson and practice modes"></li><li data-s="1"><h3>Feel the clock</h3><p>A bar fills against the real target for that section: 2:08 a question for Quant, 1:57 for Verbal, 2:15 for Data Insights.</p><img class="inl" src="img/app_q.jpg" width="645" height="1320" loading="lazy" alt="Question screen with a pace bar"></li><li data-s="2"><h3>Learn to let go</h3><p>Run past one and a half times the target and a red button appears: guess and move on. That’s a real exam skill, and nobody likes practising it.</p><img class="inl" src="img/app_letgo.jpg" width="645" height="1320" loading="lazy" alt="Question over time, with a Guess and move on button"></li><li data-s="3"><h3>Say why you missed it</h3><p>Trap, misread, concept gap, maths slip or out of time. One tap, and the pattern starts to show.</p><img class="inl" src="img/app_tag2.jpg" width="645" height="1320" loading="lazy" alt="Explanation screen asking why the answer was wrong"></li><li data-s="4"><h3>Meet it again</h3><p>Missed questions come back after one, three and seven days, with free lessons if the same topic keeps tripping you up.</p><img class="inl" src="img/app_notes.jpg" width="645" height="1320" loading="lazy" alt="Mistakes screen grouped by reason"></li></ol></div><div class="wrap"><p class="fine">Real screens from the app, filled in with sample answers.</p></div></section>
+<section class="rules"><div class="wrap split"><h2>It writes tomorrow’s questions overnight</h2>
+  <ol class="qa steps"><li><h3>Write</h3><p>A scheduled AI job drafts ten new questions on the day’s concept.</p></li><li><h3>Check</h3><p>Answers are checked in code before anything goes live.</p></li><li><h3>Explain</h3><p>Each question gets a solution, a hint and the trap it’s hiding, in four languages.</p></li><li><h3>Publish</h3><p>By about 7am the new set is in the app, ready for the first stamp.</p></li></ol></div>
+  <div class="wrap"><p class="aside">I use the same pattern at work: AI does the repetitive part, a check catches mistakes, and a person decides. That’s how I approach ad reports, promotion plans, review monitoring and emails.</p></div></section>
+<a class="next" href="paid-ads.html"><span>Next case study</span><strong>Paid ads</strong></a>
+</main>
+<footer class="contact" id="contact">
+  <h2 class="flex-type" aria-label="Say hello"><span class="ln">Say hello</span></h2>
+  <div class="ways">
+    <a class="btn" href="mailto:leese4231@gmail.com">leese4231@gmail.com</a>
+    <button class="btn ghost" id="copy" type="button">Copy email</button>
+    <a class="btn ghost" href="https://www.linkedin.com/in/sang-eun-l-3a044b235" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p class="fine">CUCKOO and NELLO campaign images belong to their brands and are shown as examples of my work.</p>
+</footer>
+<script src="site.js" defer></script>
+<script src="case.js" defer></script>
+</body>
+</html>
