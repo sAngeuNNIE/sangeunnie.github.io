@@ -37,16 +37,12 @@ $('#tear').onclick=tear;
   sp.style.setProperty('--p',(v-1)/99*100+'%');box.querySelectorAll('.tile:not(.part)').forEach(t=>t.textContent='$'+v)};
  sp.oninput=draw;draw();seen(box,.25);}
 
-/* Shop window: vertical scroll moves the rail, posters swing with speed */
-{const s=$('#window'),rail=$('#rail'),figs=$$('#rail figure');let dist=0,last=0,ang=0,vel=0,raf=0;
- const size=()=>{const on=innerWidth>900&&innerHeight>560&&!calm;s.classList.toggle('fixed',on);
-  if(on){dist=Math.max(0,rail.scrollWidth-innerWidth);s.style.height=dist+innerHeight+'px'}else{dist=0;s.style.height='';rail.style.transform='';figs.forEach(f=>f.style.transform='')}move()};
+/* Shop window: a normal sideways scroller, posters swing as it moves */
+{const pin=$('.pin'),figs=$$('#rail figure');let last=0,ang=0,vel=0,raf=0;
  const swing=()=>{vel+=(-ang)*.07;vel*=.9;ang+=vel;figs.forEach((f,i)=>f.style.transform='rotate('+(ang*(i%2?.8:1)).toFixed(2)+'deg)');
   raf=Math.abs(ang)+Math.abs(vel)>.03?requestAnimationFrame(swing):0};
- const move=()=>{if(!dist)return;const y=Math.min(dist,Math.max(0,-s.getBoundingClientRect().top+60));rail.style.transform='translate3d('+-y+'px,0,0)';
-  const d=y-last;last=y;if(d){vel=Math.max(-.7,Math.min(.7,vel+d*.004));if(!raf)raf=requestAnimationFrame(swing)}};
- addEventListener('scroll',move,{passive:true});addEventListener('resize',size);addEventListener('load',size);size();
- if(document.fonts)document.fonts.ready.then(size);}
+ pin.addEventListener('scroll',()=>{const d=pin.scrollLeft-last;last=pin.scrollLeft;if(calm||!d)return;vel=Math.max(-.7,Math.min(.7,vel+d*.004));if(!raf)raf=requestAnimationFrame(swing)},{passive:true});
+ $$('.railnav button').forEach(b=>b.onclick=()=>pin.scrollBy({left:b.dataset.d*(figs[0].offsetWidth+40),behavior:calm?'auto':'smooth'}));}
 
 /* Product image deck */
 {const im=$$('#deck img').reverse();let o=im.map((_,i)=>i),lock=false;const put=()=>o.forEach((k,p)=>im[k].dataset.p=p);put();

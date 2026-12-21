@@ -13,7 +13,7 @@ $$('.screen[tabindex]').forEach(s=>{if(calm)return;let live=true;const stop=()=>
 if($('#rows'))seen($('#rows'),.2);
 
 /* Online store: both pages move by the same distance */
-if($('#race')&&!calm){const s=$('#race'),A=$('#laneA'),B=$('#laneB'),a=A.querySelector('img'),b=B.querySelector('img'),end=A.querySelector('.end'),li=$$('#asks li'),sc=$('#score');
+if($('#race')&&!calm&&innerWidth>900){const s=$('#race'),A=$('#laneA'),B=$('#laneB'),a=A.querySelector('img'),b=B.querySelector('img'),end=A.querySelector('.end'),li=$$('#asks li'),sc=$('#score');
  const draw=()=>{const r=s.getBoundingClientRect(),t=Math.min(1,Math.max(0,(60-r.top)/(r.height-innerHeight+60)));
   const p=Math.min(1,t/.94),bm=Math.max(0,b.offsetHeight-B.clientHeight),am=Math.max(0,a.offsetHeight-A.clientHeight),y=p*bm;
   b.style.transform='translateY('+-y+'px)';a.style.transform='translateY('+-Math.min(y,am)+'px)';end.classList.toggle('on',y>am+20);
