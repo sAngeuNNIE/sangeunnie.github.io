@@ -1,6 +1,6 @@
 /* Receipts */
 const R=[
- {h:'Paid social',s:'Meta purchase campaigns, Nov to Dec 2025',l:[['Purchase share of spend','72% to 83%'],['Cost per click','Down 41%'],['Spend against plan','Within 1%'],['Purchase value','As attributed by Meta']],t:'Return',v:'19.1x'},
+ {h:'Paid social',s:'Meta purchase campaigns, Nov to Dec 2025',l:[['Purchase share of spend','72% to 83%'],['Cost per click','Down 41%'],['Spend against plan','Within 1%'],['Attribution','Meta']],t:'Return',v:'19.1x'},
  {h:'Email (EDM)',s:'11 campaigns, 6 Nov to 15 Dec 2026',l:[['Sent since May 2026','40+'],['Banners and layout','In-house'],['Lowest open rate','28%'],['Highest open rate','39%']],t:'Opened',v:'28–39%'},
  {h:'Online store',s:'cuckooaustralia.com.au',l:[['Categories covered','8'],['Questions in the finder','6'],['Claims checked','Every one'],['Comparisons and FAQs','Included']],t:'Pages rebuilt',v:'11'},
  {h:'Student community',s:'AIESEC in Macquarie',l:[['Campaign','GeoGuessr'],['Role','Brand and marketing'],['Period','Jul 2024 to Feb 2025']],t:'Participation',v:'+68%'}];

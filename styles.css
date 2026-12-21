@@ -390,3 +390,31 @@ h2+.under{margin-top:1em}
 .top,.hero,.next,.contact{padding-inline:var(--edge)}
 .rail{padding-inline:var(--edge)}
 @media(min-width:901px){.hero{grid-template-columns:minmax(0,1fr) clamp(300px,26vw,400px)}.hero h1{font-size:clamp(60px,min(10.6vw,19.5vh),152px)}}
+
+/* calm version */
+:root{--paper:#f5f4f8;--mist:#f1f0f6}
+h1,h2{font-weight:750;font-stretch:96%}
+h2{font-size:clamp(28px,2.9vw,42px);line-height:1.06}
+.hero,.top,.case .top,.contact,.chero{background:var(--paper);color:var(--ink)}
+.c-paid,.c-edm,.c-store,.c-app{--hue:var(--paper);--on:var(--ink)}
+.paid::before{background:var(--paper)}.contact::before{display:none}
+.hero h1,.chero h1{font-weight:800;line-height:.94}
+.hero h1{font-size:clamp(44px,5.4vw,76px)}
+.chero h1{font-size:clamp(40px,5vw,70px)}
+.chero{min-height:0;padding-top:clamp(70px,14vh,140px)}
+.contact h2{font-size:clamp(40px,5vw,70px);line-height:1}
+.contact{padding-block:clamp(70px,10vh,120px) 36px}
+.next strong{font-size:clamp(36px,5vw,72px)}
+.result{background:var(--mist)}
+.big div:first-child dd{font-size:clamp(76px,9vw,136px);color:var(--red)}.big dd{font-size:clamp(50px,5.6vw,84px)}
+.app,.tour{background:var(--ink)}
+.role{font-size:clamp(18px,1.5vw,22px)}.lede{font-size:clamp(17px,1.3vw,20px)}
+.stops h3{font-size:clamp(28px,2.6vw,40px)}
+@media(max-width:900px){.hero h1{font-size:12.5vw}.chero h1,.c-edm .chero h1{font-size:10.2vw}.contact h2{font-size:12vw}}
+.res{max-width:760px;border-color:var(--ink)}.res dt{max-width:30em}.res dd{font-size:clamp(22px,1.9vw,28px)}.res div:first-child dd{font-size:clamp(44px,4.6vw,66px);line-height:1;color:var(--red)}.res div{align-items:baseline}
+.honest{padding:0;background:none;margin-top:36px}.honest h3{font-size:1.1em}
+.hero{min-height:min(calc(100svh - 60px),700px)}
+@media(min-width:901px){.hero h1{font-size:clamp(44px,5.4vw,76px)}}
+.hero-copy{align-self:center}
+@media(min-width:901px){.hero{padding-bottom:56px}}
+.ticket,.receipt{filter:drop-shadow(0 1px 0 #cfcbe0) drop-shadow(0 10px 22px rgba(30,20,82,.10))}

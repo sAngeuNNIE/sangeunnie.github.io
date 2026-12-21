@@ -21,7 +21,7 @@ if($('#race')&&!calm&&innerWidth>900){const s=$('#race'),A=$('#laneA'),B=$('#lan
   li.forEach(l=>{const k=reach>=+l.dataset.at||p>.99;l.classList.toggle('yes',k);if(k){n++;o+=+l.dataset.old}});
   const h='<b>'+n+'</b> answered on the rebuilt page, <b>'+o+'</b> on the standard one';if(sc.innerHTML!==h)sc.innerHTML=h};
  addEventListener('scroll',draw,{passive:true});addEventListener('resize',draw);addEventListener('load',draw);draw();
-}else if($('#race')){$$('#asks li').forEach(l=>l.classList.add('yes'));$('#score').textContent='All six are answered on the rebuilt page. The standard one answers two.'}
+}else if($('#race')){$$('#asks li').forEach(l=>l.classList.add('yes'));$('#score').textContent='The rebuilt page answers all six. The standard one answers two.'}
 
 /* App tour: the phone follows the text */
 if($('#stops')){const li=$$('#stops li'),im=$$('#shots img');let cur=-1;
