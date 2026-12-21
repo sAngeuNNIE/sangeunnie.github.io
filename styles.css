@@ -364,7 +364,7 @@ h2+.under{margin-top:1em}
 .pin{scrollbar-color:var(--sun) #33277a}
 .both{padding-block:clamp(90px,14vh,180px);background:var(--mist)}
 .both-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(44px,7vw,120px);align-items:start}
-.hangul{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:900;font-size:clamp(80px,11vw,176px);line-height:1.1;letter-spacing:-.05em;color:var(--red);margin-top:30px}
+.who .me{font-weight:800}.me span{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:700;margin-left:.3em}
 .short{background:#fff;padding-block:clamp(34px,5vh,56px)}
 .short dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
 .short dt{font-weight:800;font-size:1.15em}
