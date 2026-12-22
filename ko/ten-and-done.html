@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GMAT 학습 앱 | 이상은</title>
-<meta name="description" content="직접 기획·디자인하고 AI로 개발한 하루 10문제 GMAT 학습 앱입니다.">
+<meta name="description" content="직접 기획·디자인하고 AI로 개발한 하루 10문제 GMAT 앱입니다. 제가 공부하려고 만들었습니다.">
 <meta name="theme-color" content="#ffd21f">
 <link rel="canonical" href="https://sangeunnie.github.io/ko/ten-and-done.html">
 <link rel="alternate" hreflang="en" href="https://sangeunnie.github.io/ten-and-done.html">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="GMAT 학습 앱 | 이상은">
-<meta property="og:description" content="직접 기획·디자인하고 AI로 개발한 하루 10문제 GMAT 학습 앱입니다.">
+<meta property="og:description" content="직접 기획·디자인하고 AI로 개발한 하루 10문제 GMAT 앱입니다. 제가 공부하려고 만들었습니다.">
 <meta property="og:image" content="https://sangeunnie.github.io/img/share.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffd21f'/%3E%3Cpath d='M8 4h16v22l-4-3-4 3-4-3-4 3z' fill='%23fff'/%3E%3Cpath d='M12 10h8M12 14h8' stroke='%231e1452' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -35,9 +35,9 @@
   </nav>
 </header>
 <main id="main">
-<section class="chero"><div class="wrap"><h1><span class="ln">하루 10문제</span><span class="ln">GMAT 학습 앱</span></h1><div class="chero-foot"><p class="lede">오랜만에 시험공부를 시작하면서 매일 부담 없이 풀 수 있는 학습 앱 Ten &amp; Done을 만들었습니다.</p><dl class="brief"><div><dt>역할</dt><dd>리서치, 디자인, 테스트</dd></div><div><dt>개발</dt><dd>AI 활용</dd></div><div><dt>언어</dt><dd>한국어, 영어, 중국어(간체·번체)</dd></div></dl></div></div></section>
-<section class="gripes"><div class="wrap split"><h2>수험생 불편 사항 조사</h2>
-  <div><p class="under">App Store 리뷰와 GMAT Club 게시글을 조사해 자주 언급되는 불편 사항을 기능에 반영했습니다.</p>
+<section class="chero"><div class="wrap"><h1><span class="ln">하루 10문제</span><span class="ln">GMAT 학습 앱</span></h1><div class="chero-foot"><p class="lede">졸업 후 오랜만에 시험공부를 하게 되어, 제가 매일 쓸 앱 Ten &amp; Done을 만들었습니다. 하루에 10문제씩 풉니다.</p><dl class="brief"><div><dt>역할</dt><dd>리서치, 디자인, 테스트</dd></div><div><dt>개발</dt><dd>AI 활용</dd></div><div><dt>언어</dt><dd>한국어, 영어, 중국어(간체·번체)</dd></div></dl></div></div></section>
+<section class="gripes"><div class="wrap split"><h2>만들기 전에 찾아본 것</h2>
+  <div><p class="under">App Store 리뷰와 GMAT Club 글에서 자주 나오는 불만을 찾아 기능으로 옮겼습니다.</p>
   <ul class="swap">
    <li><em>시간 부족</em><span>시간 표시 바, 넘어가기 버튼</span></li>
    <li><em>같은 실수 반복</em><span>오답 원인 기록, 반복 복습</span></li>
@@ -47,7 +47,7 @@
 <section class="tour"><div class="wrap tourgrid"><div class="tourphone"><div class="phone"><div class="screen fixed" id="shots"><img src="../img/app_home.jpg" width="645" height="1320" alt="오늘의 개념과 연습 모드가 있는 홈 화면" class="on"><img src="../img/app_q.jpg" width="645" height="1320" alt="시간 막대가 있는 문제 화면"><img src="../img/app_letgo.jpg" width="645" height="1320" alt="목표 시간을 넘겨 찍고 넘어가기 버튼이 나온 화면"><img src="../img/app_tag2.jpg" width="645" height="1320" alt="틀린 이유를 고르는 해설 화면"><img src="../img/app_notes.jpg" width="645" height="1320" alt="이유별로 묶은 오답 화면"></div></div></div><ol class="stops" id="stops"><li data-s="0"><h3>개념 학습 후 10문제</h3><p>5분 분량의 개념을 먼저 학습하고 같은 주제의 문제 10개를 풉니다.</p><img class="inl" src="../img/app_home.jpg" width="645" height="1320" loading="lazy" alt="오늘의 개념과 연습 모드가 있는 홈 화면"></li><li data-s="1"><h3>풀이 시간 관리</h3><p>영역별 목표 시간을 바 형태로 표시합니다. Quant 2분 8초, Verbal 1분 57초, Data Insights 2분 15초 기준입니다.</p><img class="inl" src="../img/app_q.jpg" width="645" height="1320" loading="lazy" alt="시간 막대가 있는 문제 화면"></li><li data-s="2"><h3>넘어가기 버튼</h3><p>목표 시간의 1.5배를 초과하면 답을 찍고 다음 문제로 넘어가는 버튼이 표시됩니다. 실전에 필요한 시간 배분을 연습하기 위한 기능입니다.</p><img class="inl" src="../img/app_letgo.jpg" width="645" height="1320" loading="lazy" alt="목표 시간을 넘겨 찍고 넘어가기 버튼이 나온 화면"></li><li data-s="3"><h3>오답 원인 기록</h3><p>틀린 문제마다 함정, 계산 실수 등 원인을 선택합니다.</p><img class="inl" src="../img/app_tag2.jpg" width="645" height="1320" loading="lazy" alt="틀린 이유를 고르는 해설 화면"></li><li data-s="4"><h3>간격 반복 복습</h3><p>오답은 1일, 3일, 7일 후 다시 출제되며 무료 강의 링크도 연결했습니다.</p><img class="inl" src="../img/app_notes.jpg" width="645" height="1320" loading="lazy" alt="이유별로 묶은 오답 화면"></li></ol></div><div class="wrap"><p class="fine">실제 앱 화면(영어 버전)이며, 답안은 예시입니다.</p></div></section>
 <section class="rules"><div class="wrap split"><h2>문제 자동 업데이트</h2>
   <ol class="qa steps"><li><h3>출제</h3><p>AI가 당일 주제에 맞춰 10문제를 출제합니다.</p></li><li><h3>검증</h3><p>프로그램으로 정답을 검증합니다.</p></li><li><h3>풀이</h3><p>AI가 풀이와 힌트를 4개 언어로 작성합니다.</p></li><li><h3>등록</h3><p>매일 오전 7시경 앱에 반영됩니다.</p></li></ol></div>
-  <div class="wrap"><p class="aside">실무에서도 광고 보고서, 프로모션 기획, 리뷰 점검, 이메일 제작에 AI를 활용하며, 담당자 검수를 거쳐 사용합니다.</p></div></section>
+  <div class="wrap"><p class="aside">실무에서도 광고 보고서, 프로모션 기획, 리뷰 점검, 이메일 제작에 AI를 활용하고, 결과물은 제가 직접 확인한 뒤 사용합니다.</p></div></section>
 <a class="next" href="paid-ads.html"><span>다음 프로젝트</span><strong>광고 운영</strong></a>
 </main>
 <footer class="contact" id="contact">
