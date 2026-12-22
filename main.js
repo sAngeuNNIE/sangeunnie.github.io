@@ -1,5 +1,9 @@
 /* Receipts */
-const R=[
+const R=KO?[
+ {h:'퍼포먼스 광고',s:'Meta 구매 캠페인, 2025.11~12',l:[['구매 캠페인 비중','72% → 83%'],['CPC','41% 감소'],['계획 대비 집행액','오차 1% 이내'],['기여 기준','Meta']],t:'ROAS',v:'1,910%'},
+ {h:'이메일(EDM)',s:'11건, 2026.11.06~12.15',l:[['2026년 5월 이후 발송','40건 이상'],['배너·레이아웃','직접 제작'],['최저 오픈율','28%'],['최고 오픈율','39%']],t:'오픈율',v:'28–39%'},
+ {h:'자사몰',s:'cuckooaustralia.com.au',l:[['카테고리','8개'],['추천 퀴즈 질문','6개'],['제품 정보 대조','전부'],['비교표·FAQ','포함']],t:'개편 페이지',v:'11개'},
+ {h:'학생 단체',s:'AIESEC in Macquarie',l:[['캠페인','GeoGuessr'],['역할','브랜드·마케팅'],['기간','2024.07~2025.02']],t:'행사 참여',v:'+68%'}]:[
  {h:'Paid social',s:'Meta purchase campaigns, Nov to Dec 2025',l:[['Purchase share of spend','72% to 83%'],['Cost per click','Down 41%'],['Spend against plan','Within 1%'],['Attribution','Meta']],t:'Return',v:'19.1x'},
  {h:'Email (EDM)',s:'11 campaigns, 6 Nov to 15 Dec 2026',l:[['Sent since May 2026','40+'],['Banners and layout','In-house'],['Lowest open rate','28%'],['Highest open rate','39%']],t:'Opened',v:'28–39%'},
  {h:'Online store',s:'cuckooaustralia.com.au',l:[['Categories covered','8'],['Questions in the finder','6'],['Claims checked','Every one'],['Comparisons and FAQs','Included']],t:'Pages rebuilt',v:'11'},
@@ -54,6 +58,6 @@ $('#tear').onclick=tear;
  box.innerHTML=h;seen(box,.35);}
 
 /* Stamp card */
-{const b=$('#stamps'),m=$('#stampMsg');for(let i=1;i<11;i++){const s=document.createElement('button');s.type='button';s.className='st';s.textContent=i;s.setAttribute('aria-pressed','false');s.setAttribute('aria-label','Question '+i);
+{const b=$('#stamps'),m=$('#stampMsg');for(let i=1;i<11;i++){const s=document.createElement('button');s.type='button';s.className='st';s.textContent=i;s.setAttribute('aria-pressed','false');s.setAttribute('aria-label',KO?i+'번 문제':'Question '+i);
   s.onclick=()=>{s.setAttribute('aria-pressed',s.getAttribute('aria-pressed')!=='true');const n=b.querySelectorAll('[aria-pressed=true]').length;
-   m.textContent=n===10?'All ten. See you tomorrow.':n?n+' of 10 stamped':'Tap a circle to stamp it';$('#done').classList.toggle('on',n===10)};b.append(s)}}
+   m.textContent=KO?(n===10?'오늘 열 문제 끝. 내일 봐요.':n?'10개 중 '+n+'개 찍음':'동그라미를 눌러 도장을 찍어 보세요'):n===10?'All ten. See you tomorrow.':n?n+' of 10 stamped':'Tap a circle to stamp it';$('#done').classList.toggle('on',n===10)};b.append(s)}}

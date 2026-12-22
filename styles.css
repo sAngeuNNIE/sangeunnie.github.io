@@ -421,3 +421,30 @@ h2{font-size:clamp(28px,2.9vw,42px);line-height:1.06}
 .portrait{background:none}.portrait img{filter:none;mix-blend-mode:normal}
 .racehead h2{font-size:clamp(28px,2.9vw,42px)}
 @media(min-width:901px){.stops li{min-height:56vh}}
+
+/* language switch */
+.lang{display:flex;gap:10px;align-items:center;padding-left:clamp(12px,1.6vw,22px);border-left:1px solid #cfcbe3;white-space:nowrap}
+.lang .cur{color:var(--soft);font-weight:500}
+.lang,.lang [lang=ko]{font-family:Archivo,"Pretendard Variable","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+@media(max-width:600px){.lang .cur{display:none}.lang{padding-left:11px}.top nav{gap:12px;font-size:14px}.top .name,.work button{font-size:14px}.top .name{white-space:nowrap}}
+
+/* Korean pages */
+:lang(ko) body,:lang(ko) .lang{font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+:lang(ko) body{word-break:keep-all;overflow-wrap:break-word;line-height:1.7}
+:lang(ko) :is(h1,h2){letter-spacing:-.03em;line-height:1.25;word-spacing:0}
+:lang(ko) :is(.hero h1,.chero h1){line-height:1.2;font-weight:750}
+:lang(ko) .hero h1{font-size:clamp(36px,4.3vw,60px)}
+:lang(ko) .chero h1{font-size:clamp(34px,4vw,56px)}
+:lang(ko) h2{font-size:clamp(26px,2.5vw,37px)}
+:lang(ko) .contact h2{font-size:clamp(34px,4vw,56px)}
+:lang(ko) .h-s{font-size:clamp(22px,2vw,30px)}
+:lang(ko) .next strong{font-size:clamp(32px,4vw,56px);line-height:1.2}
+:lang(ko) :is(h3,.receipt h3,.stops h3){line-height:1.35;letter-spacing:-.02em}
+:lang(ko) .receipt h3{font-size:30px}
+:lang(ko) .receipt .tot b{font-size:clamp(46px,4.4vw,64px)}
+:lang(ko) :is(.lede,.under,.aside,.who p){line-height:1.65}
+:lang(ko) .fine{line-height:1.6}
+:lang(ko) :is(.asks li,.lines li,.rows li,.swap span){line-height:1.4}
+/* English header is too wide for phones with the language link, and the footer already holds the contact details */
+@media(max-width:480px){:root:not(:lang(ko)) .top nav>a[href$="#contact"]{display:none}}
+@media(max-width:350px){:root:not(:lang(ko)) .top{padding-inline:14px}:root:not(:lang(ko)) .top nav{gap:9px}}
