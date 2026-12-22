@@ -19,9 +19,9 @@ if($('#race')&&!calm&&innerWidth>900){const s=$('#race'),A=$('#laneA'),B=$('#lan
   b.style.transform='translateY('+-y+'px)';a.style.transform='translateY('+-Math.min(y,am)+'px)';end.classList.toggle('on',y>am+20);
   const reach=(y+B.clientHeight*.6)/b.offsetHeight;let n=0,o=0;
   li.forEach(l=>{const k=reach>=+l.dataset.at||p>.99;l.classList.toggle('yes',k);if(k){n++;o+=+l.dataset.old}});
-  const h=KO?'개편한 페이지에서 <b>'+n+'</b>개, 기본 구성에서 <b>'+o+'</b>개 답변':'<b>'+n+'</b> answered on the rebuilt page, <b>'+o+'</b> on the standard one';if(sc.innerHTML!==h)sc.innerHTML=h};
+  const h=KO?'답변한 질문: 리뉴얼 <b>'+n+'</b>개, 기존 <b>'+o+'</b>개':'<b>'+n+'</b> answered on the rebuilt page, <b>'+o+'</b> on the standard one';if(sc.innerHTML!==h)sc.innerHTML=h};
  addEventListener('scroll',draw,{passive:true});addEventListener('resize',draw);addEventListener('load',draw);draw();
-}else if($('#race')){$$('#asks li').forEach(l=>l.classList.add('yes'));$('#score').textContent=KO?'여섯 가지 질문에 개편한 페이지는 모두, 기본 구성은 두 가지만 답합니다.':'The rebuilt page answers all six. The standard one answers two.'}
+}else if($('#race')){$$('#asks li').forEach(l=>l.classList.add('yes'));$('#score').textContent=KO?'답변한 질문: 리뉴얼 6개, 기존 2개':'The rebuilt page answers all six. The standard one answers two.'}
 
 /* App tour: the phone follows the text */
 if($('#stops')){const li=$$('#stops li'),im=$$('#shots img');let cur=-1;

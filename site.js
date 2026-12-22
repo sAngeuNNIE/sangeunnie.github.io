@@ -34,4 +34,4 @@ const seen=(el,th)=>new IntersectionObserver((es,ob)=>es.forEach(e=>{if(e.isInte
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden){set(false);b.focus()}});
  p.addEventListener('focusout',e=>{if(e.relatedTarget&&!e.relatedTarget.closest('.work'))set(false)});}
 
-$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('leese4231@gmail.com');b.textContent=KO?'복사했습니다':'Email copied'}catch{b.textContent='leese4231@gmail.com'}setTimeout(()=>b.textContent=KO?'이메일 주소 복사':'Copy email',2200)};
+$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('leese4231@gmail.com');b.textContent=KO?'복사했습니다':'Email copied'}catch{b.textContent='leese4231@gmail.com'}setTimeout(()=>b.textContent=KO?'메일 주소 복사':'Copy email',2200)};
